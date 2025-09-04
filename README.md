@@ -8,7 +8,7 @@
 
 ## 🔹 About Me  
 
-- 🧩 2+ years as Frontend Developer (ReactJS, React Native, Flutter)  
+- 🧩 3+ years as Frontend Developer (ReactJS, React Native, Flutter)  
 - 📈 Currently training as Data Analyst at Red & White Multimedia Education  
 - 💡 Passionate about solving problems with data-driven insights and building scalable apps  
 - 🌍 Based in Ahmedabad, India  
